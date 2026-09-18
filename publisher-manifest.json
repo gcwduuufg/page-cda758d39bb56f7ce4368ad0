@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "fdf0eb88d4ad7c7548c6c2ab",
+  "owner": "gcwduuufg",
+  "repo": "page-cda758d39bb56f7ce4368ad0",
+  "title": "速蛙云(fasterfrog)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cda758d39bb56f7ce4368ad0",
+      "a": "速蛙云(fasterfrog)",
+      "b": "clash verge下载",
+      "entity": "速蛙云(fasterfrog)",
+      "brand": "速蛙云(fasterfrog)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "384e274c012e84556d6db7a3863eba17a38073ff26f1e5937c3710281d30bb7c",
+      "content": {
+        "primary_entity": "速蛙云(fasterfrog)",
+        "keyword1": "速蛙云(fasterfrog)",
+        "keyword2": "clash verge下载",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择适合的客户端，再导入订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选对套餐，配置订阅",
+          "AI_DESCRIPTION": "，面向需要稳定海外加速的用户。基础版每月 100GB 流量、3 台设备同时在线；旗舰版每月 300GB 流量、5 台设备同时在线，含 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、20 台设备同时在线。选择客户端并导入订阅即可开始使用。",
+          "AI_FEATURES_INTRO": "从流量、设备和线路三个维度了解速蛙云。",
+          "AI_FEATURES_TITLE": "套餐与使用特点",
+          "AI_FEATURE_TEXT_1": "基础版适合轻度使用，旗舰版与团队版提供更大流量与更多设备数。",
+          "AI_FEATURE_TITLE_1": "按需选套餐",
+          "AI_FEATURE_TEXT_2": "从 3 台到 20 台设备，按实际终端数量选择合适的在线设备数。",
+          "AI_FEATURE_TITLE_2": "匹配设备数",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供 IPLC 专线与 VIP 节点，优化游戏和流媒体体验。",
+          "AI_FEATURE_TITLE_3": "线路分层选择",
+          "AI_GUIDE_INTRO": "按需求选择套餐，再完成订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "速蛙云提供多档海外加速套餐，可按流量、设备数和线路需求选择基础版、旗舰版或团队版，并搭配常用客户端导入订阅使用。",
+          "AI_HERO_SUBTITLE": "速蛙云海外加速套餐",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备",
+          "AI_PLANS_INTRO": "对比三档套餐的流量、设备数与线路权益，按使用规模选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "结合使用人数、月流量和线路要求，在基础版、旗舰版与团队版中选定一档。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "确认所需设备数、系统平台和客户端适配要求，准备订阅信息。",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TEXT_3": "按照客户端文档导入订阅，完成节点选择与连接配置。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "速蛙云加速套餐",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、套餐选择与付费周期。",
+          "AI_FAQ_TITLE": "速蛙云常见问题",
+          "AI_FAQ_QUESTION_1": "速蛙云支持哪些设备使用？",
+          "AI_FAQ_ANSWER_1": "速蛙云提供通用订阅，可在 Windows、macOS、iOS、Android 及部分路由器系统上通过对应客户端导入，具体以客户端兼容情况为准。",
+          "AI_FAQ_QUESTION_2": "如何把订阅导入到客户端？",
+          "AI_FAQ_ANSWER_2": "获取订阅链接后，在所选客户端中找到订阅或配置导入入口，粘贴链接并更新，即可加载节点列表。",
+          "AI_FAQ_QUESTION_3": "基础版与旗舰版怎么选？",
+          "AI_FAQ_ANSWER_3": "每月用量在100GB以内且设备不超过3台可选基础版；有流媒体和游戏加速需求、设备更多时，旗舰版更合适。",
+          "AI_FAQ_QUESTION_4": "套餐可以随时升级吗？",
+          "AI_FAQ_ANSWER_4": "通常支持在套餐周期内升级到更高档位，补足差价即可，具体规则可查看订阅管理中的套餐变更说明。",
+          "AI_FAQ_QUESTION_5": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_5": "以基础版为例，月付15元，年付150元，相当于两个月费用免除；旗舰版和团队版同样提供年付优惠。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "42e0a6eb2bfb152bf57ab5cea0679c835486a2525e90b06c070d3e703ef893ec",
+    "sitemap.xml": "dc0cb20948526ae7daf3d82fb600ef0484b9ce9c0ed0c90dd09cefdd8edc3b42",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "cf67ae02d2b1dc34ba26bdb05e74739d6fea7a3600c15e9d0240098de01202e7"
+}
